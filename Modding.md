@@ -83,4 +83,7 @@ If you want to remove all vanilla enemies, so that you can add your own, use the
 
 ```python
 enemies = []
+l1mobs = []
+l2mobs = []
+l3mobs = []
 ```
