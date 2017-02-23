@@ -77,3 +77,10 @@ l1mobs.append("earthworm") # Can also be appended to l2mobs or l3mobs, for level
 ```
 
 Of course the Enemy() class takes a huge load of arguments, all of which can be found in the `classes.py` file.
+
+###Clearing up all enemies
+If you want to remove all vanilla enemies, so that you can add your own, use the following code:
+
+```python
+enemies = []
+```
