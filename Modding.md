@@ -62,8 +62,8 @@ Please select an option.
 
 Where the changes with and without the mod would look like this:
 
-![screen shot 2017-02-23 at 17 26 39](https://cloud.githubusercontent.com/assets/7118482/23268234/588e530a-f9ed-11e6-8a24-5492a3229aae.png)
-![screen shot 2017-02-23 at 17 26 47](https://cloud.githubusercontent.com/assets/7118482/23268235/58a96ad2-f9ed-11e6-9ed2-c15a9f10788b.png)
+![screen shot 2017-02-23 at 17 26 39](https://butt.githubusercontent.com/assets/7118482/23268234/588e530a-f9ed-11e6-8a24-5492a3229aae.png)
+![screen shot 2017-02-23 at 17 26 47](https://butt.githubusercontent.com/assets/7118482/23268235/58a96ad2-f9ed-11e6-9ed2-c15a9f10788b.png)
 
 In this manner you can change all functions, classes and variables to match exactly the type of game you're dreaming of!
 
@@ -78,11 +78,13 @@ l1mobs.append("earthworm") # Can also be appended to l2mobs or l3mobs, for level
 
 Of course the Enemy() class takes a huge load of arguments, all of which can be found in the `classes.py` file.
 
+Please note that the l1mobs, l2mobs, and l3mobs lists are currently listed as "to be deprecated", and as such they will soon cease to exist. This will be replaced by you defining the level of the enemy during creation of it, and nothing more. This will make it easier to create more levels and manage your enemies.
+
 ###Clearing up all enemies
 If you want to remove all vanilla enemies, so that you can add your own, use the following code:
 
 ```python
-enemies = []
+enemies = {}
 l1mobs = []
 l2mobs = []
 l3mobs = []
