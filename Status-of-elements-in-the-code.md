@@ -4,5 +4,13 @@ This page defines the status of particular elements. Whether they're deprecated,
 ##To be deprecated
 Elements listed as to be deprecated are slated for deprecation, but no modifications have been made yet, and as such no alternative to this element exists in the code yet.  
   
-**l1mobs, l2mobs, and l3mobs lists**
+
+##Deprecated
+Elements listed as deprecated still exist, so that your code will not break, but have a preferred and alternative way to accomplish the same thing instead.
+  
+
+##Removed
+Elements listed as removed have been removed from the code, and mods utilizing this code will break.
+
+**l1mobs, l2mobs, and l3mobs lists**  
 These lists contain all enemies that are encounterable for a given player level. They will be removed and replaced with defining enemy levels during their creation.
