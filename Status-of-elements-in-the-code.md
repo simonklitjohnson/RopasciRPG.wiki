@@ -13,4 +13,4 @@ Elements listed as deprecated still exist, so that your code will not break, but
 Elements listed as removed have been removed from the code, and mods utilizing this code will break.
 
 **l1mobs, l2mobs, and l3mobs lists**  
-These lists contain all enemies that are encounterable for a given player level. Instead simply define the level of the enemy during initiation of it (`enemies['enemy'] = Enemy(...)`)
+These lists contained all enemies that are encounterable for a given player level, but have been removed. Instead simply define the level of the enemy during initiation of it (`enemies['enemy'] = Enemy(...)`)
