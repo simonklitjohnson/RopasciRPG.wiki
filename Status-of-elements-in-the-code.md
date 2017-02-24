@@ -1,6 +1,11 @@
 #What?
 This page defines the status of particular elements. Whether they're deprecated, slated to be deprecated or now removed from the code. Whether retaining code using this element in your mod will in any way, shape or form break the functionality of your mod.
 
+**From existing to removed:**  
+* An element will be listed as to be deprecated.
+* Next release, this element is now deprecated.
+* Next release, this element is now removed.
+
 ##To be deprecated
 Elements listed as to be deprecated are slated for deprecation, but no modifications have been made yet, and as such no alternative to this element exists in the code yet.  
   
