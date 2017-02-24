@@ -1,0 +1,8 @@
+#What?
+This page defines the status of particular elements. Whether they're deprecated, slated to be deprecated or now removed from the code. Whether retaining code using this element in your mod will in any way, shape or form break the functionality of your mod.
+
+##To be deprecated
+Elements listed as to be deprecated are slated for deprecation, but no modifications have been made yet, and as such no alternative to this element exists in the code yet.
+
+*l%smobs lists*
+These lists contain all enemies that are encounterable for a given player level. They will be removed and replaced with defining enemy levels during their creation.
