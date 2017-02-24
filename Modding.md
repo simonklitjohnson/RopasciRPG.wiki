@@ -25,7 +25,7 @@ You can call your `.py`-files whatever you like, but a good idea is to name them
 ##Coding
 A good rule of thumb is to not remove any original functionality of the game without the user knowing so. You can redefine any variable, function or class from within your mods.
 
-Want to change the initial menu, by adding another option for people to select? Simply go to the file in which the initiate() function is located (`loops/initiate.py` as of writing) and copy the contents of the function into one of your `.py`-files, retaining the function name (in this case `def initiate()`). Your custom initiate function will now be loaded instead of the vanilla function. An example of a custom initiate function could look like this:
+Want to change the initial menu, by adding the title? Simply go to the file in which the initiate() function is located (`loops/initiate.py` as of writing) and copy the contents of the function into one of your `.py`-files, retaining the function name (in this case `def initiate()`). Your custom initiate function will now be loaded instead of the vanilla function. An example of a custom initiate function could look like this:
 
 ```python
 def initiate():
@@ -62,8 +62,8 @@ Please select an option.
 
 Where the changes with and without the mod would look like this:
 
-![screen shot 2017-02-23 at 17 26 39](https://butt.githubusercontent.com/assets/7118482/23268234/588e530a-f9ed-11e6-8a24-5492a3229aae.png)
-![screen shot 2017-02-23 at 17 26 47](https://butt.githubusercontent.com/assets/7118482/23268235/58a96ad2-f9ed-11e6-9ed2-c15a9f10788b.png)
+![screen shot 2017-02-23 at 17 26 39](https://cloud.githubusercontent.com/assets/7118482/23268234/588e530a-f9ed-11e6-8a24-5492a3229aae.png)
+![screen shot 2017-02-23 at 17 26 47](https://cloud.githubusercontent.com/assets/7118482/23268235/58a96ad2-f9ed-11e6-9ed2-c15a9f10788b.png)
 
 In this manner you can change all functions, classes and variables to match exactly the type of game you're dreaming of!
 
