@@ -4,8 +4,6 @@ As of february 23, 2017, RopasciRPG introduced the concept of modding. Mods allo
 
 You can add new items, enemies, weapon tiers, shops, locations and more through modding. Modding also allows you to easily pack up this code and distribute it to others, so that they too can enjoy your creation.
 
-Please note that savegames created in vanilla RopasciRPG are not compatible with savegames created in a modded version of RopasciRPG.
-
 ##Getting started
 You might have noticed that in your download of RopasciRPG, there is now a file called `modload.py` in the `tools` directory. Modload ensures that all mods placed in a `mods` directory next to the `rrpg.py`-file will be loaded upon game launch.
 
@@ -62,8 +60,8 @@ Please select an option.
 
 Where the changes with and without the mod would look like this:
 
-![screen shot 2017-02-23 at 17 26 39](https://cloud.githubusercontent.com/assets/7118482/23268234/588e530a-f9ed-11e6-8a24-5492a3229aae.png)
-![screen shot 2017-02-23 at 17 26 47](https://cloud.githubusercontent.com/assets/7118482/23268235/58a96ad2-f9ed-11e6-9ed2-c15a9f10788b.png)
+![screen shot 2017-02-23 at 17 26 39](https://butt.githubusercontent.com/assets/7118482/23268234/588e530a-f9ed-11e6-8a24-5492a3229aae.png)
+![screen shot 2017-02-23 at 17 26 47](https://butt.githubusercontent.com/assets/7118482/23268235/58a96ad2-f9ed-11e6-9ed2-c15a9f10788b.png)
 
 In this manner you can change all functions, classes and variables to match exactly the type of game you're dreaming of!
 
@@ -81,8 +79,28 @@ enemies['earthworm'] = Enemy("Earthworm", "earthworm", ["..."])
 Of course the Enemy() class takes a huge load of arguments, all of which can be found in the `classes.py` file.
 
 ###Clearing up all enemies
-If you want to remove all vanilla enemies, so that you can add your own, use the following code:
+If you want to remove all vanilla enemies, so that you only have your own, simply clear out the enemies dict:
 
 ```python
 enemies = {}
+```
+
+###Adding a new item
+Adding a new item works much in the same manner as adding a new enemy.  
+
+To add a new item you need the following code in one of your mod's `py`-file. We will call the item "MASSIVE Health Potion".
+
+```python
+items['mashp'] = Enemy("MASSIVE Health Potion", "mashp", "Gives you 10 HP!", "You do not need a health potion at this time", "20", "heal", "10", "1")
+```
+
+This item will heal the player 10 (as defined by "heal" and the last "10" above). It will cost a measly 20 gold and requires you to be level 1 to buy and use.  
+
+For custom item effects, you have to redefine the `applyeffect` function found in `entities/itemeffects.py`. You'll notice that as of writing this there are three effects there: "heal", "detect", and "flee". You can dig a little into the code to see how it all works
+
+###Clearing up all items
+If you want to remove all vanilla items, so that you only have your own, simply clear out the items dict:
+
+```python
+items = {}
 ```
