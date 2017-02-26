@@ -60,8 +60,8 @@ Please select an option.
 
 Where the changes with and without the mod would look like this:
 
-![screen shot 2017-02-23 at 17 26 39](https://butt.githubusercontent.com/assets/7118482/23268234/588e530a-f9ed-11e6-8a24-5492a3229aae.png)
-![screen shot 2017-02-23 at 17 26 47](https://butt.githubusercontent.com/assets/7118482/23268235/58a96ad2-f9ed-11e6-9ed2-c15a9f10788b.png)
+![screen shot 2017-02-23 at 17 26 39](https://cloud.githubusercontent.com/assets/7118482/23268234/588e530a-f9ed-11e6-8a24-5492a3229aae.png)
+![screen shot 2017-02-23 at 17 26 47](https://cloud.githubusercontent.com/assets/7118482/23268235/58a96ad2-f9ed-11e6-9ed2-c15a9f10788b.png)
 
 In this manner you can change all functions, classes and variables to match exactly the type of game you're dreaming of!
 
@@ -104,3 +104,5 @@ If you want to remove all vanilla items, so that you only have your own, simply 
 ```python
 items = {}
 ```
+
+Please note that by default a player starts with 1 Health Potion as defined in the __init_ function of the Player class in `classes.py`. If you remove this item, redefine the Player class to ensure no breakage.
