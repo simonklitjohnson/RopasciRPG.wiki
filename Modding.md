@@ -7,9 +7,9 @@ You can add new items, enemies, weapon tiers, shops, locations and more through 
 Please note that savegames created in vanilla RopasciRPG are not compatible with savegames created in a modded version of RopasciRPG.
 
 ##Getting started
-You will notice that in your download of RopasciRPG, there is now a directory called `mods`. Herein is a file called `autoload.py`. Autoload ensures that all mods placed in this directory will be loaded upon game launch.
+You might have noticed that in your download of RopasciRPG, there is now a file called `modload.py` in the `tools` directory. Modload ensures that all mods placed in a `mods` directory next to the `rrpg.py`-file will be loaded upon game launch.
 
-To create a new mod, create a directory in your `mods` directory. Call it whatever you want your mod to be named. Within your new mod directory, only one file is required of you to have. This it the `mod.json` file. In here you need to define a name for your mod, and if you want to, you can define a lot of other information, such as author, description, and so on and so forth.
+To create a new mod, create a directory called `mods` next to rrpg.py. In here, create a directory for your mod. Call it whatever you want your mod to be named. Within your new mod directory, only one file is required of you to have. This it the `mod.json` file. In here you need to define a name for your mod, and if you want to, you can define a lot of other information, such as author, description, and so on and so forth.
 
 The contents of a minimal `mod.json` file will look like this:
 ```json
@@ -25,7 +25,7 @@ You can call your `.py`-files whatever you like, but a good idea is to name them
 ##Coding
 A good rule of thumb is to not remove any original functionality of the game without the user knowing so. You can redefine any variable, function or class from within your mods.
 
-Want to change the initial menu, by adding the title? Simply go to the file in which the initiate() function is located (`loops/initiate.py` as of writing) and copy the contents of the function into one of your `.py`-files, retaining the function name (in this case `def initiate()`). Your custom initiate function will now be loaded instead of the vanilla function. An example of a custom initiate function could look like this:
+Want to change the initial menu, by changing the title? Simply go to the file in which the initiate() function is located (`loops/initiate.py` as of writing) and copy the contents of the function into one of your `.py`-files, retaining the function name (in this case `def initiate()`). Your custom initiate function will now be loaded instead of the vanilla function. An example of a custom initiate function could look like this:
 
 ```python
 def initiate():
@@ -67,25 +67,22 @@ Where the changes with and without the mod would look like this:
 
 In this manner you can change all functions, classes and variables to match exactly the type of game you're dreaming of!
 
+##Disabling mods
+If you have a mod in the mod directory, but you do not wish for RopasciRPG to load the mod, simply create an empty file called "disabled" (with no extension) in the mod directory, and the mod will not be loaded.
+
 ##Examples
 ###Adding a new enemy
 To add a new enemy you need the following code in one of your mod's `py`-file. We will call the enemy "Earthworm".
 
 ```python
 enemies['earthworm'] = Enemy("Earthworm", "earthworm", ["..."])
-l1mobs.append("earthworm") # Can also be appended to l2mobs or l3mobs, for level 2 or level 3 mobs.
 ```
 
 Of course the Enemy() class takes a huge load of arguments, all of which can be found in the `classes.py` file.
-
-Please note that the l1mobs, l2mobs, and l3mobs lists are currently listed as "to be deprecated", and as such they will soon cease to exist. This will be replaced by you defining the level of the enemy during creation of it, and nothing more. This will make it easier to create more levels and manage your enemies.
 
 ###Clearing up all enemies
 If you want to remove all vanilla enemies, so that you can add your own, use the following code:
 
 ```python
 enemies = {}
-l1mobs = []
-l2mobs = []
-l3mobs = []
 ```
