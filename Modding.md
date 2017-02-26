@@ -91,7 +91,7 @@ Adding a new item works much in the same manner as adding a new enemy.
 To add a new item you need the following code in one of your mod's `py`-file. We will call the item "MASSIVE Health Potion".
 
 ```python
-items['mashp'] = Enemy("MASSIVE Health Potion", "mashp", "Gives you 10 HP!", "You do not need a health potion at this time", "20", "heal", "10", "1")
+items['mashp'] = Item("MASSIVE Health Potion", "mashp", "Gives you 10 HP!", "You do not need a health potion at this time", "20", "heal", "10", "1")
 ```
 
 This item will heal the player 10 (as defined by "heal" and the last "10" above). It will cost a measly 20 gold and requires you to be level 1 to buy and use.  
